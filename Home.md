@@ -1,3 +1,4 @@
+![](https://www.google.fr/imgres?imgurl=https%3A%2F%2Fimg.freepik.com%2Fvecteurs-premium%2Fbouclier-rouge-fond-rouge-qui-dit-cybersecurite_42077-16510.jpg&tbnid=ajWbdN2ARe9oLM&vet=10CAIQxiAoAGoXChMI6OjEkeeOiAMVAAAAAB0AAAAAEAc..i&imgrefurl=https%3A%2F%2Ffr.freepik.com%2Fvecteurs-premium%2Fbouclier-rouge-fond-rouge-qui-dit-cybersecurite_42221225.htm&docid=B-zBR_n4rVeTBM&w=626&h=313&itg=1&q=cybers%C3%A9curit%C3%A9%20red%20team&ved=0CAIQxiAoAGoXChMI6OjEkeeOiAMVAAAAAB0AAAAAEAc)
 <!DOCTYPE html>
 <html lang="fr">
 <head>
