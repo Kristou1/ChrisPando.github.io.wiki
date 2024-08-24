@@ -1,5 +1,18 @@
-![](https://www.parasoft.com/wp-content/uploads/2021/05/Image-2-scaled-e1680734067769.jpeg)
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mon Portfolio en Cybersécurité</title> 
+</head>
+<body>
+  <header>
+    <h1>Bienvenue sur mon Portfolio en Cybersécurité</h1>
+    <p>Je suis <strong>PANDOSY Christope</strong>, un passionné de cybersécurité en reconversion. Ce portfolio présente mes compétences, mes projets et mon parcours.</p>
+  </header>
 
-# # # Je mJe m'appelle Christophe PANDOSY'appelle Christophe PANDOSY
-
-# # # Je suis pentester certifié
+  <section id="about">
+    <h2>À propos de moi</h2>
+    <p>Avec un intérêt croissant pour la sécurité des systèmes d'information, j'ai décidé de me reconvertir dans la cybersécurité après plusieurs années en tant que comptable.</p>
+    <p>J'ai acquis des compétences clés comme l'analyse des vulnérabilités, la gestion des incidents de sécurité, et la mise en place de solutions de sécurité.</p>
+  </section>
