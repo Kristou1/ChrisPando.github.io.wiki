@@ -10,7 +10,7 @@
       font-family: 'Roboto', sans-serif;
       margin: 0;
       padding: 0;
-      background-image: url('https://img.freepik.com/vecteurs-premium/fond-rouge-noir-cadenas-circuit-imprime-mot-cybersecurite-dessus_42077-16537.jpg'); /* Remplacez par l'URL de votre image */
+      background-image: url('https://img.freepik.com/vecteurs-premium/fond-rouge-noir-cadenas-circuit-imprime-mot-cybersecurite-dessus_42077-16537.jpg'); 
       background-size: cover;
       background-position: center;
       background-repeat: no-repeat;
@@ -18,7 +18,16 @@
       color: white;
       text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8); /* Ajoute une ombre au texte pour le rendre lisible */
     }
-
+    body::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-color: rgba(0, 0, 0, 0.5); /* Couche noire semi-transparente */
+      z-index: -1; /* Placer l'overlay derrière le contenu */
+    }
     header {
       text-align: center;
       padding: 20px;
